@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Conda / venv
+venv/
+.env/
+
+# Data files
+data/train.csv
+data/test.csv
+
+# Models
+models/*.pkl
+
+# OS
+.DS_Store
